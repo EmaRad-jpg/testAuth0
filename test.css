@@ -1,0 +1,16 @@
+/* Hide email input + related label/hint/error */
+.auth0-lock input[type="email"],
+.auth0-lock input[name*="email"],
+.auth0-lock .auth0-lock-input-email,
+.auth0-lock .auth0-lock-username,
+label[for*="email"],
+label[for*="Email"],
+.auth0-lock .auth0-lock-username + .auth0-lock-hint,
+.auth0-lock .auth0-lock-username ~ .auth0-lock-error {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
